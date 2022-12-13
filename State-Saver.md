@@ -22,7 +22,7 @@ Not all objects have to be saved. A wall that stays in the same place does not h
 
 1. Click the plus sign under Unity Game Objects (Figure 2) and drag the wanted object into the slot that has just been added
 
-![](https://ibb.co/Y0jjtR2)]
+![](https://ibb.co/Y0jjtR2)
 Figure 2
 
 2. Add the saveObject script to the object that has been put into the list. Also give the object an unique ID. (ID's can't be randomly generated during runtime since all changes that are made during runtime will be reset...)

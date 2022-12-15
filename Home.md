@@ -1,5 +1,3 @@
-Welcome to the VR4VET wiki!
-
 # Short Introduction
 
 VR4VET or "Virtual Reality for Career Guidance and Vocational Education and Training"  

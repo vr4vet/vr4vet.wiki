@@ -6,9 +6,9 @@
 * [Compiling](Compiling-VR4VET)
 * [Pipelines](CI-pipelines)
 
-**Code**
-* [Components](Components)
-* [Prefabs](Prefabs)
+**Components**
+
+**Prefabs**
 
 **UX and UI**
 * [New UI 2.0](UI2)

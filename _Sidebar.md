@@ -11,6 +11,7 @@
 * [State saver](state-saver)
 
 **Prefabs**
+* [Tablet](tablet)
 
 **UX and UI**
 * [New UI 2.0](UI2)

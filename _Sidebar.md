@@ -7,6 +7,7 @@
 * [Pipelines](CI-pipelines)
 
 **Components**
+* [Sound manager](sound-manager)
 
 **Prefabs**
 

@@ -1,5 +1,5 @@
 **About VR4VET**
-* [Introduction](Introduction)
+* [Home](Home)
 
 **Development Process**
 * [Agile Workflow](Agile-Workflow-in-VR4VET)

@@ -1,3 +1,5 @@
+**About VR4VET**
+
 **Development Process**
 * [Agile Workflow](Agile-Workflow-in-VR4VET)
 * [Compiling](Compiling-VR4VET)

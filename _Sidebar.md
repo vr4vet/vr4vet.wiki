@@ -14,5 +14,3 @@
 
 **UX and UI**
 * [New UI 2.0](UI2)
-
-[Index](pages)

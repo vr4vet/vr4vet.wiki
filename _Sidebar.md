@@ -8,6 +8,7 @@
 
 **Components**
 * [Sound manager](sound-manager)
+* [State saver](state-saver)
 
 **Prefabs**
 

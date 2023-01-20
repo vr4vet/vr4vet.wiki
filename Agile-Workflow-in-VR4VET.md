@@ -5,3 +5,9 @@ Tasks are created as issues in the Gitlab repository. Every intent to change cod
 # Branches
 
 After assigning yourself to the issue to develop the feature, you need to create a branch which is based on the develop branch. How you do this is up to you - you can create it using your Git client but there is also a button on each issue that can be used to generate the branch for you. The important part during the creation of the branch is that it should be based on the develop branch and not the master branch. Branches which introduce new features should have the prefix "features/" to group them. Implementations which are concerned with maintaining existing code can be given a "maintenance/" prefix. To indicate to which issue a branch belongs, you can start the name of the branch after the prefix with the issue's ID, followed by a short name of the issue. For instance, an issue with the ID 42 which states that a login solution should be implemented can be implemented on a branch "features/61-npc-intro-speech".
+
+# Release a new Version
+
+The version on the master branch is the live version that is actually delivered to customers. Therefore, the application should be in its best possible state when merging into master. The entire workflow with the feature branches and merge reviews should ensure that no low-quality code or half-finished features end up on the master branch.
+
+To create a new release, create a release branch based on the develop branch. This branch freezes the feature set of the application for this release. After testing the overall state of the application on the release branch and further stabilizing the code, it can be merged both into the master branch and the develop branch.

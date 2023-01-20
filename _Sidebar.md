@@ -9,6 +9,7 @@
 **Components**
 * [Sound manager](sound-manager)
 * [State saver](state-saver)
+* [Translation system](translation-system)
 
 **Prefabs**
 * [Tablet](tablet)

@@ -8,8 +8,7 @@ This repository contains the 360 degree video player prefabs project which is us
 3. Now you have a new folder “360VideoPlayer” with some subfolders.
 4. Drag “VideoManager” prefab from 360VideoPlayer -> Prefabs folder to your scene.
 
-![Adding custom package in Unity](/ReadMePictures/360video-readme-01.png)
-![Adding custom package in Unity](/ReadMePictures/360video-readme-01.png)
+![localization_assetTable](/ReadMePictures/360video-readme-01.png)
 
 # Assigning the player
 1. For adding a new “VideoObject” that will play a 360-degree video, you need to add a new “VideoObject” prefab to your scene. 

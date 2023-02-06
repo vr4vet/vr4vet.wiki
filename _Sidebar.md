@@ -10,6 +10,7 @@
 * [Sound manager](sound-manager)
 * [State saver](state-saver)
 * [Translation system](translation-system)
+* [Video Player](video-player)
 
 **Prefabs**
 * [Tablet](tablet)

@@ -10,6 +10,9 @@
 * [Sound manager](sound-manager)
 * [State saver](state-saver)
 * [Translation system](translation-system)
+* [Pause Menu](pause-menu)
+* [Tablet](tablet)
+* [Data Holder](data-holder)
 * [Video Player](video-player)
 
 **Prefabs**

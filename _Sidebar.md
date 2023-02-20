@@ -11,8 +11,8 @@
 * [State saver](state-saver)
 * [Translation system](translation-system)
 * [Pause Menu](pause-menu)
-* [Tablet](tablet)
 * [Data Holder](data-holder)
+* [Tablet](tablet)
 * [Video Player](video-player)
 
 **Prefabs**

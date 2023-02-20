@@ -42,7 +42,7 @@ Go to Window -> AI -> Navigation and then press the bake button. Remember to che
 
 You can give points to the player by using this code:
 
-TaskHolder.AddPoints(string activityName, string skillName, int points)
-Eg: TaskHolder.AddPoints("Find  the  helmet",  "Accuracy",  20);`
+`TaskHolder.AddPoints(string activityName, string skillName, int points)`
+Eg: `TaskHolder.AddPoints("Find  the  helmet",  "Accuracy",  20);`
 This code line will give 20 points to the activity “Find the helmet” for the players Accuracy.
 

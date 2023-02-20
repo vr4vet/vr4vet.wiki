@@ -9,7 +9,7 @@ Note: this system is going to be changed to have Skills, Tasks -> Subtask inside
 1. Go to VR4VET/Components/Tasks/Prefabs
 2. Drag the ** Data Holder** component into your first scene. 
 
-## Using the Prefab
+## Scripts
 
 This prefab consists of 2 Scripts 
 

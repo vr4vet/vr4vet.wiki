@@ -17,7 +17,7 @@ There are 2 Fields you **need** to make sure are added to the menu
 ![image](https://user-images.githubusercontent.com/8094167/220328503-9d70ebe4-ab96-4c84-9b30-ee5186299533.png)
 
 ## Canvases
-The Pause-Menu Contains 3 Canvases, all of them having the **Canvas Follow* Script
+The Pause-Menu Contains 3 Canvases, all of them having the *Canvas Follow* Script
 1. MainCanvas
 2. AboutCanvas
 3. ControlCanvas

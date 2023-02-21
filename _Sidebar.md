@@ -7,10 +7,10 @@
 * [Pipelines](CI-pipelines)
 
 **Components**
+* [Pause Menu](pause-menu)
 * [Sound manager](sound-manager)
 * [State saver](state-saver)
 * [Translation system](translation-system)
-* [Pause Menu](pause-menu)
 * [Data Holder](data-holder)
 * [Tablet](tablet)
 * [Video Player](video-player)

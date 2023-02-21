@@ -3,7 +3,7 @@
 The Canvas-Follow script makes a canvas follow the direction where the player is looking with a delay.
 It can be added to any Canvas that has the VR-Canvas Script.
 
-##Inspector
+## Inspector
 
 1. Player: the player to follow. If nothing is assigned it will look for the PLayer tag.
 2. Delay: Delay it takes to follow the Player. the smaller the delay the more resources it consumes

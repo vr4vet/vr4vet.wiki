@@ -15,8 +15,5 @@
 * [Tablet](tablet)
 * [Video Player](video-player)
 
-**Prefabs**
-* [Tablet](tablet)
-
 **UX and UI**
 * [UI](UI)

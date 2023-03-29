@@ -12,6 +12,7 @@
 * [State saver](state-saver)
 * [Translation system](translation-system)
 * [Data Holder](data-holder)
+* [XR Rig Advanced](Player)
 * [Tablet](tablet)
 * [Video Player](video-player)
 

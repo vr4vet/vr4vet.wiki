@@ -1,0 +1,3 @@
+To use the transition method, you must put the SceneTransitionManager into your scene and call the SceneTransition method. The parameter for the method should be the Build index of the scen you want to load.
+
+The Transition method is a coroutine so the player is free to do whatever while the next scene is being loaded, the fade will not start until the next scene is just about to run Start() and Awaken() methods, at which point it will fade out, unload the old scene, finish loading the new scene and fade back in

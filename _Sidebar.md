@@ -15,7 +15,7 @@
 * [XR Rig Advanced](Player)
 * [Tablet](tablet)
 * [Video Player](video-player)
-* [Scene transition method](Scene-transition-manager)
+* [Scene transition method](Scene-transition-method)
 
 **UX and UI**
 * [UI](UI)

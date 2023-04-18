@@ -5,6 +5,7 @@
 * [Agile Workflow](Agile-Workflow-in-VR4VET)
 * [Compiling](Compiling-VR4VET)
 * [Pipelines](CI-pipelines)
+* [Coding conventions] (Coding-Conventions)
 
 **Components**
 * [Pause Menu](pause-menu)

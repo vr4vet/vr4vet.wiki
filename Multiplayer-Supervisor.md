@@ -11,5 +11,6 @@ To add an object to be tracked, simply add the following components to the objec
 
 ## Settings for voice chat
 The voice chat can be tuned to your liking. This can be done in the speaker object which can be found in the network player prefab. Here are some of the important settings than can changed:
-Spatial Blend: one extreme is 2d sound, here every sound from all around you is evenly loud and comes from all sides. The other extreme is 3D sound where all sound comes from the direction of the source and none from other directions. A value somewhere in between is recommended.
-Min Distance (under 3D sound settings): Sound coming from less than this distance are played as 2d sounds.
+*Spatial Blend: one extreme is 2d sound, here every sound from all around you is evenly loud and comes from all sides. The other extreme is 3D sound where all sound comes from the direction of the source and none from other directions. A value somewhere in between is recommended.
+*Min Distance (under 3D sound settings): Sound coming from closer than this distance do not become louder.
+*Max Distance (under 3D sound settings): Sound coming from further than this distance do not become less.

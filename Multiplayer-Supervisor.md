@@ -1,5 +1,5 @@
 # Multiplayer/Supervisor
-## Imports
+## Imports (Should be set up already)
 To use the multiplayer/supervisor assets, amke sure PUN 2 ans Photon Voice 2 are imported. Once those are important make sure you set up the PUN project under Window > Photon Unity Network > PUN Wizard. Click 'Set Up Project' and use '6d28e34f-bdeb-440c-a693-6e9ff7340de6' as the app-id
 
 ## Adding the managers

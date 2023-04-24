@@ -1,4 +1,6 @@
 # Multiplayer/Supervisor
+## Imports
+To use the multiplayer/supervisor assets, amke sure PUN 2 ans Photon Voice 2 are imported
 ## Adding the managers
 To start, add the Network Manager and the Voice Manager into the scene (The prefabs can be found under Assets > VR4VET > Prefabs > multiplayer).
 Make sure that the Network Player prefab is in Assets > Resources. It will also be included in the multiplayer folder but for the program to find it, it has to be in the Resources folder as well.

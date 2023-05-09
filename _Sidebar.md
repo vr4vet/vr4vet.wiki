@@ -17,6 +17,8 @@
 * [Tablet](tablet)
 * [Video Player](video-player)
 * [Scene transition method](Scene-transition-method)
+* [Tutorial](Tutorial)
+
 
 **UX and UI**
 * [UI](UI)

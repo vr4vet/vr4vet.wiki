@@ -1,6 +1,6 @@
 In VR4VET, we structure the task in data in the following format. Each task contains a Subtask, and each Subtask contains steps. You can find more information about this in the Methodology files. 
 
-# Scriptable Objects (Task, Subtask, Skill)
+## Scriptable Objects (Task, Subtask, Skill)
 We decided to store the date of on scriptable object, so it's easy to store, change, and share the data. You create a new one by right-clicking on the project Folder > Create > Task. Please store your Scriptable Objects In the same Folder.
 
 ![image](https://github.com/vr4vet/vr4vet/assets/8094167/07cb38fc-a5af-4e5d-bd59-265722947585)

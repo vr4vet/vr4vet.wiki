@@ -24,7 +24,8 @@ During the experience you want to change the states to completed, add feedback e
 You can access and change the data throw TaskHolder
 ` TaskHoder.GetSkills (skillname) `
 ` TaskHoder.GetTask (Taskname) `
-Throw the skills and task, you can also access the subtask by name, and the steps inside the Subtask the same way.`  Step GetStep(string stepname)` 
+Throw the skills and task, you can also access the subtask by name, and the steps inside the Subtask the same way.
+` Step GetStep(string stepname)` 
 
 All the relevant are public for you to change, in addition there are some function you may want to use.   
 

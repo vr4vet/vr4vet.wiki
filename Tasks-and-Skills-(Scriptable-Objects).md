@@ -59,6 +59,8 @@ void AddPoints(int value)
 # Prefab/Scene Use (Data Holder) 
 your project should have a Data Holder prefab in the first scenes. This holds TaskHolder.cs which access the *Scriptable Objects* you want to use. (This prefab also holds the NavigationManager.cs which is not working yet.)
 
+The *Tablet* also accesses the data throw Data Holder, so it won't work if you haven't defined it before. 
+
 ![image](https://github.com/vr4vet/vr4vet/assets/8094167/cb830e5d-5940-42b6-9afb-7ae0c685b1ed)
 
 list of skills and task empty 

@@ -60,10 +60,12 @@ void AddPoints(int value)
 your project should have a Data Holder prefab in the first scenes. This holds TaskHolder.cs which access the *Scriptable Objects* you want to use. (This prefab also holds the NavigationManager.cs which is not working yet.)
 
 ![image](https://github.com/vr4vet/vr4vet/assets/8094167/cb830e5d-5940-42b6-9afb-7ae0c685b1ed)
+
 list of skills and task empty 
 
  
 ![image](https://github.com/vr4vet/vr4vet/assets/8094167/1b9cf922-c33b-4993-90b2-7053f9dcfd27)
+
 There is no need to be concern about the Subtasks related to the Tasks and Skills since those are specified in their Scriptable objects.
 However, make sure that the Skill related Subtasks exist inside of one of the Tasks.
 

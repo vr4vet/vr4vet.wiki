@@ -8,6 +8,7 @@
 * [Coding conventions](Coding-Conventions)
 
 **Components**
+* [Task Data](task-skills)
 * [Pause Menu](pause-menu)
 * [Sound manager](sound-manager)
 * [State saver](state-saver)

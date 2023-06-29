@@ -1,4 +1,5 @@
 The name of the prefab is "New Tablet"
+
 ![image](https://github.com/vr4vet/vr4vet/assets/8094167/d57d8fc5-216f-4325-8071-8b8854f7de70)
 
 

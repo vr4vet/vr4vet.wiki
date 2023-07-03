@@ -7,6 +7,7 @@
 There are 2 Fields you **need** to make sure are added to the menu
 1. Player: The Player object so the menu can position itself correctly 
 2. Menu Layers: the layers that will be rendered while you are in pause mode
+![image](https://github.com/vr4vet/vr4vet/assets/8094167/4dec79f1-5361-4a1a-9eb5-6f21194ed03f)
 ![image](https://user-images.githubusercontent.com/8094167/220340423-d08d8804-7568-4173-a658-459fd12ae5b5.png)
 
 ## Optional values

@@ -38,12 +38,12 @@ All the relevant are public for you to change, in addition there are some functi
 `private int GetArchivedPoints()`
 
 ### Subtask
-`
+```
 Step GetStep(string stepname)
 float GeneralPercent()
 void SetCompleated(bool isCompleated)
 void AddPoints(int value)
-`
+```
 
 ### Step
 `

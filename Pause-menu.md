@@ -1,6 +1,6 @@
 
 # Adding Prefab & Setting values
-- Drag the prefab to your scene from VR4VET/Components/PauseMenu/Prefabs
+- Drag the prefab to your scene from VR4VET/Components/PauseMenu/Prefabs/VR4VER-PauseMenu
 - If you wish you open the menu, you just need to assign NewMenuManger.PressHoldMenu to an input.
 Note: you should use this method for both long press and short press inputs
 

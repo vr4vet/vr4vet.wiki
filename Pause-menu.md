@@ -22,7 +22,7 @@ These are the layers that will be rendered while you are in pause mode, excludin
 
 
 ## Canvases 
-The Pause-Menu Contains 3 Canvases, all of them having the *Canvas Follow* Script: https://github.com/vr4vet/vr4vet/wiki/Canvas-follow-script
+The Pause-Menu Contains 3 Canvases, all of them having the *Canvas Follow* Script: [Canvas Follow](canvas-follow)
 1. MainCanvas
 2. AboutCanvas
 3. ControlCanvas

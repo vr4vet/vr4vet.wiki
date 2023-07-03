@@ -7,6 +7,7 @@ Note: you should use this method for both long press and short press inputs
 ## Menu Layers 
 This is the only field that you **need** to assign.
 These are the layers that will be rendered while you are in pause mode, excluding the other layers
+
 ![image](https://github.com/vr4vet/vr4vet/assets/8094167/4dec79f1-5361-4a1a-9eb5-6f21194ed03f)
 
 

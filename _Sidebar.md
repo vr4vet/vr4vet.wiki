@@ -19,7 +19,7 @@
 
 **Data components**
 * [Content data structure](Content-data-structure)
-* [Data Holder](data-holder)
+* [Navigation manager](Navigation-manager)
 * [Tablet](tablet)
 
 **UX and UI**

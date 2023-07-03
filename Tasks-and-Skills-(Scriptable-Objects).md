@@ -13,7 +13,7 @@ Steps are defined inside a Subtask to avoid too much clutter, plus we don't need
 The autocomplete functionality makes it so, that if you complete all the step repetitions, the state of the Subtask is also changed to completed.  
 ![image](https://github.com/vr4vet/vr4vet/assets/8094167/bb9e330a-76e1-4e75-b47f-2be1e38753ae)
 
-#Skills 
+## Skills
 In skills, you also define the related subtaks 
 ![image](https://github.com/vr4vet/vr4vet/assets/8094167/0539f870-0996-4cb7-9ad0-859020236bfc)
 

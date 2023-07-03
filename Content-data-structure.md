@@ -30,10 +30,9 @@ Throw the skills and task, you can also access the subtask by name, and the step
 All the relevant are public for you to change, in addition there are some function you may want to use.   
 
 ### Task
-`
-bool CheckSubtaksCompleated()
-Subtask GetSubtask(string name)
-`
+`bool CheckSubtaksCompleated()`
+`Subtask GetSubtask(string name)`
+
 
 ### Skills
 `private int GetArchivedPoints()`

@@ -35,24 +35,22 @@ All the relevant are public for you to change, in addition there are some functi
 
 
 ### Skills
-`private int GetArchivedPoints()`
+- `private int GetArchivedPoints()`
 
 ### Subtask
-```
-Step GetStep(string stepname)
-float GeneralPercent()
-void SetCompleated(bool isCompleated)
-void AddPoints(int value)
-```
+- `Step GetStep(string stepname)`
+- `float GeneralPercent()`
+- `void SetCompleated(bool isCompleated)`
+- `void AddPoints(int value)`
+
 
 ### Step
-`
-void CompleateRep()
-float CompleatedPercent()
-void CompleateAllReps()
-void SetCompleated(bool value, bool compleateReps)
-void AddPoints(int value)
-`
+- `void CompleateRep()`
+- `float CompleatedPercent()`
+- `void CompleateAllReps()`
+- `void SetCompleated(bool value, bool compleateReps)`
+- `void AddPoints(int value)`
+
 
 
 # Data Holder prefab use in the Scene

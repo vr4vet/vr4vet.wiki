@@ -11,6 +11,6 @@ Make Sure to add the tablet to the player pocket or "Holster" in the "Starting I
 
 
 ### currently missing features :
-- A field to change the name of the "job taste" in all canvases (issue: )
-- Navigation (issue: )
-- Audio (issue: )
+- A field to change the name of the "job taste" in all canvases (issue: https://github.com/vr4vet/vr4vet/issues/128)
+- Navigation (issue: https://github.com/vr4vet/vr4vet/issues/95)
+- Audio (issue: ) What audio???

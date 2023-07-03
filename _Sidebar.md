@@ -8,18 +8,19 @@
 * [Coding conventions](Coding-Conventions)
 
 **Components**
-* [Task Data](task-skills)
 * [Pause Menu](pause-menu)
 * [Sound manager](sound-manager)
 * [State saver](state-saver)
 * [Translation system](translation-system)
-* [Data Holder](data-holder)
 * [XR Rig Advanced](Player)
-* [Tablet](tablet)
 * [Video Player](video-player)
 * [Scene transition method](Scene-transition-method)
 * [Tutorial](Tutorial)
 
+**Data components**
+* [Content data structure](Content-data-structure)
+* [Data Holder](data-holder)
+* [Tablet](tablet)
 
 **UX and UI**
 * [UI](UI)

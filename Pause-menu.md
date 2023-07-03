@@ -17,6 +17,8 @@ These are the layers that will be rendered while you are in pause mode, excludin
 3. Walls Material: When Paused, this material becomes transparent, it won't work is the Material is set to Opaque or if it is part of an Fbx
 4. Hold to Open: If true, you need to hold the input key to open the Menu
 ![image](https://user-images.githubusercontent.com/8094167/220340341-17c4aa72-a7cc-4158-9243-6dfd9a4830c9.png)
+![image](https://github.com/vr4vet/vr4vet/assets/8094167/302809c2-2913-4e41-a2bc-ce0fcf22aded)
+
 
 
 

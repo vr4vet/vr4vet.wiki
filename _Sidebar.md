@@ -16,7 +16,7 @@
 * [Video Player](video-player)
 * [Scene transition method](Scene-transition-method)
 * [Tutorial](Tutorial)
-* [UI Debugger](UI Debugger)
+* [UI Debugger](UI-Debugger)
 
 **Data components**
 * [Content data structure](Content-data-structure)

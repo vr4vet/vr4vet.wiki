@@ -51,6 +51,27 @@ All the relevant are public for you to change, in addition there are some functi
 - `void SetCompleated(bool value)`
 - `void AddPoints(int value)`
 
+Code Example 
+
+```
+    public GameObject DataHolder = new GameObject();
+    void ExampleMethod()
+    {
+        TaskHolder dataHolder = DataHolder.GetComponent<TaskHolder>();
+        //Add points to a subtask
+        dataHolder.GetTask("Task1").GetSubtask("sub1").AddPoints(4);
+        //compleating a task
+        dataHolder.GetTask("Task1").Compleated = true;
+        // pointer to a step that you maybe want to use often
+        Step step1 = dataHolder.GetTask("Task1").GetSubtask("sub1").GetStep("grab box");
+        //compleatee a rep of a step everytime that condition happens
+        if (Thig_happens)
+        {
+            step1.CompleateRep();
+        }
+
+    }
+```
 
 
 # Data Holder prefab use in the Scene

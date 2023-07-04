@@ -48,7 +48,7 @@ All the relevant are public for you to change, in addition there are some functi
 - `void CompleateRep()`
 - `float CompleatedPercent()`
 - `void CompleateAllReps()`
-- `void SetCompleated(bool value, bool compleateReps)`
+- `void SetCompleated(bool value)`
 - `void AddPoints(int value)`
 
 

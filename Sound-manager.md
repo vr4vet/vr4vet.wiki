@@ -9,7 +9,8 @@ Music Eg: A relaxing background track, a song, etc
 Voices Eg: The voice on an NPC, the Voice of text to search, etc.
 
 In order to play sounds from these 3 Audio-Sources you should use the following methods:
-
+'''
 PlayEffect(AudioClip clip)
 PlayVoice(AudioClip clip)
 PlayMusic(AudioClip clip)
+'''

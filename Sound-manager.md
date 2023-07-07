@@ -18,6 +18,7 @@ PlayMusic(AudioClip clip)
 ```
 
 - Change Volume
+(Mute is volume=0)
 ```
  ChangeMasterVolume (float value)
 ChangeMusicVolume(float value)

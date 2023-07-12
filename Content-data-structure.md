@@ -39,6 +39,7 @@ All the relevant are public for you to change, in addition there are some functi
 
 ### Subtask
 - `Step GetStep(string stepname)`
+- `bool Compleated()`  it returns the complated status , if the atocomplete box is selected it will return true when all it's steps are compleated
 - `float GeneralPercent()`
 - `void SetCompleated(bool isCompleated)`
 - `void AddPoints(int value)`

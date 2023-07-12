@@ -24,5 +24,4 @@
 * [Tablet](tablet)
 
 **UX and UI**
-* [UI](UI)
 * [Canvas Follow](canvas-follow)

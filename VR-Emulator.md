@@ -15,3 +15,5 @@ There are some other keyboard inputs in the input action map, I will cover the o
 - Z/V: Trigger
 - C/N: Thumb near
 - T: Activate BNG time stop
+
+Official BNG documentation: https://wiki.beardedninjagames.com/en/Extras/VREmulator

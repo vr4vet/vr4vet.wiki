@@ -13,6 +13,7 @@
 * [State saver](state-saver)
 * [Translation system](translation-system)
 * [XR Rig Advanced](Player)
+> * [VR Emulator](VR-emulator)
 * [Video Player](video-player)
 * [Scene transition method](Scene-transition-method)
 * [Tutorial](Tutorial)

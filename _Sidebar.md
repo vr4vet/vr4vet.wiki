@@ -6,6 +6,7 @@
 * [Compiling](Compiling-VR4VET)
 * [Pipelines](CI-pipelines)
 * [Coding conventions](Coding-Conventions)
+* [Naming conventions](Naming-convention)
 
 **Components**
 * [Pause Menu](pause-menu)

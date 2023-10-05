@@ -2,7 +2,7 @@ Naming packages:
 
 Every package should be named like this:
 
-VR4VET-<<prefab name>>-<<version number>>.unitypackage
+VR4VET-\<prefab name\>-\<version number\>.unitypackage
 
 Prefab name:
 

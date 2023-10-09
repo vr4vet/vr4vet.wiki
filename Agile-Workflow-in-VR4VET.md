@@ -23,3 +23,5 @@ When creating a package, one should:
 * Merge their changes (from their fork) into a package-relevant branch, branch "tablet" for the tablet package, et cetera for whatever other package one desires to update. From this specific branch, we then merge into develop.
 
 * When the changes are deemed complete enough for an official release of said individual package, they should be merged into main/master, as usual.
+
+* After this, we export a unitypackage containing all the required data - which excludes any proprietary libraries, if necessary - and upload it to the Releases tab on the VR4VET repo.

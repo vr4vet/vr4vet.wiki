@@ -20,7 +20,6 @@ To create a new release, create a release branch based on the develop branch. Th
 As previously stated, the version on the main branch is the one which is meant to be delivered to customers, and thus must be finished from all points of view. 
 
 When creating a package, one should:
-1. Merge their changes (from their fork) to a package-relevant branch, branch "tablet" for the tablet package, et cetera for whatever other package one desires to update.
+* Merge their changes (from their fork) into a package-relevant branch, branch "tablet" for the tablet package, et cetera for whatever other package one desires to update. From this specific branch, we then merge into develop.
 
-2. When the changes are deemed complete enough for an official release of said individual package, they should be merged into develop, then into main/master, as usual.
-
+* When the changes are deemed complete enough for an official release of said individual package, they should be merged into main/master, as usual.

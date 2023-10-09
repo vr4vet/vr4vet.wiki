@@ -19,9 +19,9 @@ To create a new release, create a release branch based on the develop branch. Th
 
 As previously stated, the version on the main branch is the one which is meant to be delivered to customers, and thus must be finished from all points of view. 
 
-When creating a package, one should:
-* Merge their changes (from their fork) into a package-relevant branch, branch "tablet" for the tablet package, et cetera for whatever other package one desires to update. From this specific branch, we then merge into develop.
+The process of creating a release package goes like this:
+* One should merge their changes (from their fork) into a package-relevant branch, [branch "tablet" for the tablet package](https://github.com/vr4vet/vr4vet/tree/tablet), et cetera for whatever other package one desires to update.
 
-* When the changes are deemed complete enough for an official release of said individual package, they should be merged into main/master, as usual.
+* As a general rule, the develop branch should be regularly updated with the current changes - after being built and tested for any major issues - When the changes are deemed complete enough for an official release of said individual package, they should be merged into main/master, as usual.
 
-* After this, we export a unitypackage containing all the required data - which excludes any proprietary libraries, if necessary - and upload it to the Releases tab on the VR4VET repo.
+* After this, we export a [unitypackage](https://docs.unity3d.com/2018.1/Documentation/Manual/HOWTO-exportpackage.html) containing all the required data - which excludes any proprietary libraries, according to the individual case - and upload it to the [Releases page.](https://github.com/vr4vet/vr4vet/releases)

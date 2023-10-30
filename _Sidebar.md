@@ -1,6 +1,6 @@
 **About VR4VET**
 * [Home](Home)
-* [Codebase Architecture](Codebase Architecture)
+* [Codebase Architecture](https://github.com/vr4vet/vr4vet/wiki/Codebase-Architecture)
 
 **Development Process**
 * [Agile Workflow](Agile-Workflow-in-VR4VET)

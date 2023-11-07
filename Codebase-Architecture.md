@@ -22,7 +22,7 @@ Scenario content can be found in the relevant repository, not in the Core reposi
 When starting a new scenario, it is recommended to modularize the custom content by placing it in a folder named after said scenario. To make merging new content from the VR4VET core easier.
 
 
-# List of used third party assets, libraries, et cetera
+# Third party assets, libraries, etc
 
 OpenXR
 

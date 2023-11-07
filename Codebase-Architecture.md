@@ -14,8 +14,9 @@ Core scenes can be found in `Assets/VR4VET/Scenes`.
 It's highly recommended, when working simultaneously on the same scene, to make a copy of it instead, for less conflict errors. One can simply take turns and copy the changed objects from the target scene's clone to the target scene.
 
 
-## Scenario content:
-Scenario content can be found in the relevant repository, not in the Core repository.
+## Scenario content
+
+Scenario content can be found in the relevant repository ([Blue Sector](https://github.com/vr4vet/Blue-Sector), [Construction sector](https://github.com/vr4vet/Construction-sector), [Cloud Engineering](https://github.com/vr4vet/cloud-engineering)), not in the Core repository.
 When starting a new scenario, it is recommended to modularize the custom content by placing it in a folder named after said scenario. To make merging new content from the VR4VET core easier.
 
 

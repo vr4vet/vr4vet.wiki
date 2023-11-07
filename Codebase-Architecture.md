@@ -1,9 +1,6 @@
 Note: All the VR4VET specific content can be found in `Assets/VR4VET/*`, anything else is either a library, plugin or an example for such things.
 
 
-# Proprietary Software
-BNG (Bearded Ninja Games) Framework is proprietary software and thus cannot be stored on the online repository, you will need to put your own copy in the empty folder `Assets/BNG Framework`.
-
 # Specific cases 
 
 ## User Interface
@@ -31,3 +28,7 @@ TextMeshPro
 Bearded Ninja Games Framework
 
 Fantasy Skybox FREE
+
+## Proprietary Software
+
+BNG (Bearded Ninja Games) Framework is proprietary software and thus cannot be stored on the online repository, you will need to put your own copy in the empty folder `Assets/BNG Framework`.

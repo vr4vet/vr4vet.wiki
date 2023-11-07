@@ -29,6 +29,9 @@ When starting a new scenario, it is recommended to modularize the custom content
 # List of used third party assets, libraries, et cetera
 
 OpenXR
+
 TextMeshPro
+
 Bearded Ninja Games Framework
+
 Fantasy Skybox FREE

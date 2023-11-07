@@ -10,7 +10,7 @@ BNG (Bearded Ninja Games) Framework is proprietary software and thus cannot be s
 For example, the Tablet UI itself - `Assets/VR4VET\Components\Tablet\UI`
 However, if one just wishes to use the [Tablet](https://github.com/vr4vet/vr4vet/wiki/Tablet) itself, instead go to  `Assets/VR4VET\Components\Tablet\Prefabs` and use the "New Tablet" object. You will have to enable the Main Menu panel in the prefab as of 11/07/2023.
 
-Likewise with PauseMenu, or MultiUserUI, et cetera.
+Likewise with [Pause Menu](https://github.com/vr4vet/vr4vet/wiki/pause-menu), or MultiUserUI, et cetera.
 
 ## Scenes
 Core scenes can be found in `Assets/VR4VET/Scenes`.

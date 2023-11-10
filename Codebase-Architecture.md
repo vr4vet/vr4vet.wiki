@@ -1,26 +1,52 @@
 Note: All the VR4VET specific content can be found in `Assets/VR4VET/*`, anything else is either a library, plugin or an example for such things.
+## General concerns
+### Functionality requirements
+* Modularity - the various prefabs we use should be able to be packaged separately and loaded into the various scenarios as UnityPackages. This simply means that functionality should be divided in the scripts pertaining to the various prefabs. Examples: Tablet, NPC, Player/VR Interface, et cetera.
+
+### Quality attributes
+* The Core should be well labelled and transparent- contributors should try to keep their additions to the folder of the feature they pertain to. For example, most components have both a regular Scripts folder, and a folder for the UI elements, for the sake of clarity. Make sure to abide by the [naming conventions](https://github.com/vr4vet/vr4vet/wiki/Naming-convention), as well as the [coding conventions](https://github.com/vr4vet/vr4vet/wiki/Coding-Conventions);
+* Performance is a concern. VR isn't commonly used on low-end office PC that runs Windows XP, however, do try to take the optimal, least computationally intensive way to do things. Keep polygon count at a minimum as long as it fits the artistic style.
+
+### Business requirements
+* Credit all third party assets, respecting their license, if you use any.
+Examples: BNG Framework should not be uploaded to the repository.
+### Design and architectural patterns 
+BNG Framework often uses the observer pattern, it is good to keep that in mind when handling user input and object interaction.
+* Photon library uses the singleton pattern a handful of times.
+* The Tablet uses singleton patterns, as there should be only one tablet inside a scene.
+* In the case of scenarios, a recommendation would be the prototype pattern- having objects that create the desired object on resetting the task/subtask might be useful in recreating the initial state if one desires to have scenarios or areas in which the game state can be reset- say, if the player made the wrong choice and must undo their actions. Or if you wish to add the functionality to return to previous subtasks...
 
 
-# Specific cases 
 
-## User Interface
+### Technical choices
+* Virtual Reality was picked because it mitigates the usual dissociation people less familiar with technological media often experience when trying to use educational tools of this nature- VR on the other hand, is incredibly immersive, and a clear-cut superior choice for this purpose.
+
+* Unity is a very accessible tool. A second choice would be Godot or Unreal, however, the first is less known with fewer public libraries, especially for VR, while the latter, while being a very popular choice for AAA games, can often be very intensive on the system requirements.
+Unity has the perfect mix of accessibility and an abundance of VR-related libraries, which made it the optimal choice for VR4VET.
+
+* BNG Framework is has a quite exhaustive implementation of VR with numerous options allowing things like buttons or levers one can manipulate in a preset way, as well as loose free-standing physics objects. Very pleasant to work with.
+
+
+## Specific cases 
+
+### User Interface
 For example, the Tablet UI itself - `Assets/VR4VET\Components\Tablet\UI`
 However, if one just wishes to use the [Tablet](https://github.com/vr4vet/vr4vet/wiki/Tablet) itself, instead go to  `Assets/VR4VET\Components\Tablet\Prefabs` and use the "New Tablet" object. You will have to enable the Main Menu panel in the prefab as of 11/07/2023.
 
 Likewise with [Pause Menu](https://github.com/vr4vet/vr4vet/wiki/pause-menu), or MultiUserUI, et cetera.
 
-## Scenes
+### Scenes
 Core scenes can be found in `Assets/VR4VET/Scenes`.
 It's highly recommended, when working simultaneously on the same scene, to make a copy of it instead, for less conflict errors. One can simply take turns and copy the changed objects from the target scene's clone to the target scene.
 
 
-## Scenario content
+### Scenario content
 
 Scenario content can be found in the relevant repository ([Blue Sector](https://github.com/vr4vet/Blue-Sector), [Construction sector](https://github.com/vr4vet/Construction-sector), [Cloud Engineering](https://github.com/vr4vet/cloud-engineering)), not in the Core repository.
 When starting a new scenario, it is recommended to modularize the custom content by placing it in a folder named after said scenario. To make merging new content from the VR4VET core easier.
 
 
-# Third party assets, libraries, etc
+### Third party assets, libraries, etc
 
 OpenXR
 

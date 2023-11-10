@@ -48,7 +48,7 @@ BNG Framework often uses the observer pattern, it is good to keep that in mind w
 
 
 ### Technical choices
-* Virtual Reality was picked because it mitigates the usual dissociation people less familiar with technological media often experience when trying to use educational tools of this nature- VR on the other hand, is incredibly immersive, and a clear-cut superior choice for this purpose.
+* Many young people in today's labor market are playing games. For this generation, technology is a natural part of life, they are keen to use digital channels and social media to get information about potential study possibilities and jobs. At the same time, traditional professions and channels of communication ‘lag behind’ digitally and often rely on text-only presentation modes. Therefore, there is a need to explore new and more efficient ways to communicate with young job seekers through digital experiences and channels, as well as to facilitate engaging and safe working experiences (Ref)[http://dx.doi.org/10.1109/VR.2019.8798179]. Virtual Reality was picked because it mitigates the usual dissociation people less familiar with technological media often experience when trying to use educational tools of this nature- VR on the other hand, is incredibly immersive, and a clear-cut superior choice for this purpose. 
 
 * Unity is a very accessible tool. A second choice would be Godot or Unreal, however, the first is less known with fewer public libraries, especially for VR, while the latter, while being a very popular choice for AAA games, can often be very intensive on the system requirements.
 Unity has the perfect mix of accessibility and an abundance of VR-related libraries, which made it the optimal choice for VR4VET.

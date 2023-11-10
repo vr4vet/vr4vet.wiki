@@ -9,8 +9,9 @@ Note: All the VR4VET specific content can be found in `Assets/VR4VET/*`, anythin
 
 ### Business requirements
 
-Goal 1. Improving employability of youth
+The business requirements follow the goals and objectives defined in the [VR4VET project](https://vr4vet.eu).
 
+Goal 1. Improving employability of youth
 
 Obj. 1.1 To make vocational education and career guidance a more engaging and interactive experience with original and innovative VR training and demonstration materials
 

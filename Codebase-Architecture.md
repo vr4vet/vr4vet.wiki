@@ -13,31 +13,33 @@ The business requirements follow the goals and objectives defined in the [VR4VET
 
 Goal 1. Improving employability of youth
 
-Obj. 1.1 To make vocational education and career guidance a more engaging and interactive experience with original and innovative VR training and demonstration materials
+* Obj. 1.1 To make vocational education and career guidance a more engaging and interactive experience with original and innovative VR training and demonstration materials
 
-Obj. 1.2 To reach out and collaborate with vocational education and career guidance stakeholders during and after the project to facilitate the adoption of the new VR resources
+* Obj. 1.2 To reach out and collaborate with vocational education and career guidance stakeholders during and after the project to facilitate the adoption of the new VR resources
 
 Goal 2. Innovating vocational education and career guidance with a new type of VR training
 
-To support a higher-level objective: Obj. 2.1 To create a pedagogical approach for vocational education and career guidance based on the active participation in realistic workplace scenarios and developing a sense of mastery in the participants
+* To support a higher-level objective: Obj. 2.1 To create a pedagogical approach for vocational education and career guidance based on the active participation in realistic workplace scenarios and developing a sense of mastery in the participants
 
-To support a higher-level objective: Obj. 2.2 To create a design methodology with processes for developing scenarios, content and VR interaction applicable to any profession
+* To support a higher-level objective: Obj. 2.2 To create a design methodology with processes for developing scenarios, content and VR interaction applicable to any profession
 
-Obj. 2.3 To set up and maintain a technical infrastructure for a sustainable open-source development process enabling in-kind contribution by interested community members during and after the project
+* Obj. 2.3 To set up and maintain a technical infrastructure for a sustainable open-source development process enabling in-kind contribution by interested community members during and after the project
 
-Obj. 2.4 To develop prefabricated resources and building blocks, so that the development process is simplified and the resultant VR apps are consistent
+* Obj. 2.4 To develop prefabricated resources and building blocks, so that the development process is simplified and the resultant VR apps are consistent
 
 Goal 3. Innovating Higher Education via customer-driven and multidisciplinary project-based learning
-Obj. 3.1 To design educational projects for Higher-Education students following student-active learning and project-based learning approaches and enabling their participation in the development of the VR apps
-Obj. 3.2 To attract Higher-Education students from different relevant study programs to multidisciplinary and international teams
+
+* Obj. 3.1 To design educational projects for Higher-Education students following student-active learning and project-based learning approaches and enabling their participation in the development of the VR apps
+
+* Obj. 3.2 To attract Higher-Education students from different relevant study programs to multidisciplinary and international teams
 
 to support all objectives in this Goal: Goal 4. Facilitating the capacity building of Vocational Education and career guidance organizations:
 
-Obj. 4.1 To design a course and training materials on VR for Vocational Education
+* Obj. 4.1 To design a course and training materials on VR for Vocational Education
 
-Obj. 4.2 To design and evaluate an replicable course model on VR for Vocational Education
+* Obj. 4.2 To design and evaluate an replicable course model on VR for Vocational Education
 
-Obj. 4.3 To organize three trainer workshops aiming at the participants to become proficient users of VR for Vocational Education
+* Obj. 4.3 To organize three trainer workshops aiming at the participants to become proficient users of VR for Vocational Education
 
 
 ### Design and architectural patterns 

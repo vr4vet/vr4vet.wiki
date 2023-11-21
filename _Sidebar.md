@@ -20,6 +20,7 @@
 * [Scene transition method](Scene-transition-method)
 * [Tutorial](Tutorial)
 * [UI Debugger](UI-Debugger)
+* [NPC](NPC)
 
 **Data components**
 * [Content data structure](Content-data-structure)

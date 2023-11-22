@@ -1,18 +1,202 @@
 # How to add a NPC to a new scene
-- Add the necessary prefab:
-  - **NPCToPlayerReferenceManager**
-    - This is a singleton, and is easly accessed from the other scripts
-    - Holds object-reference that the NPC needs both cannot be set in the prefab
-    - You **need** to drag and drop the correct values here
-- Add/spawn NPC(s) and configure them to your use case
-  - The following scripts are found at the root object on the NPC or at the child called *CollisionTriggerHandler*:
-    - the script **Coversation controller** holds the NPC dialogue trees and has methods for changing between them
-    - the script **Follow The Player Controller** specifies if the NPC should follow after the player and at what distance
-    - the script **Set Character Model** lets you decide the appearance and voice of the NPC
-  - You can look at the scripts **NPCSpawner** and **EventTriggerDemo** to see how you would spawn in NPCs
-    - **NPCSpawner.cs**: Script for spawning a NPC in a scene. Customizable with boolean value for shouldFollow (user) and a position where it should spawn.
-    - **EventTrigger.cs:** Guidance script for triggering spawning and toggling shouldFollow for NPC. This must be loaded with the NPC-prefab located in /NPC folder. This is just an example script which can be used as a skeleton for loading in NPC on specific cases. 
+## Add the necessary prefab:
+- **NPCToPlayerReferenceManager** *(Will hopefully be replaced by BNG functionality in the future)*
+  - This is a singleton, and is easily accessed from the other scripts
+  - Holds object-reference that the NPC needs, but cannot be set in the prefab
+  - You **need** to drag and drop the correct values here:
+  - ![image](https://github.com/vr4vet/vr4vet/assets/69582478/5b844aae-01fb-453b-ab32-6042c87331e6)
 
+## Create one or more NPCs through making one or more Scriptable Objects
+
+![image](https://github.com/vr4vet/vr4vet/assets/69582478/b66dc1a2-d9a1-4e8a-87a6-4790ce76f895)
+
+- Fill in the information as desired: 
+
+![image](https://github.com/vr4vet/vr4vet/assets/69582478/155dd33d-2c15-4c77-91ca-f8d0c6afa8c0)
+
+- **Name Of NPC:** Can be whatever, but is displayed in the name tag above the NPC's head
+- **NPCPrefab:** There is only one NPC prefab currently, so use that one. This field should be prefilled.
+- **CharacterModel:**
+   - Look in the folder called CharacterModels and choose one that looks fitting 
+   - Find and download your own humanoid model form the inter-webs, there is more information about this written further down
+- **CharacterAvatar:** Choose the one corresponding to the model yo selected above
+  - ![image](https://github.com/vr4vet/vr4vet/assets/69582478/d5264ada-780f-4718-869b-f7df6718683a)
+- **VoicePresetIds:** The voiceSDK comes with a number of predefined voices (you can also make your own). Should normally be an integer in the range [0 , 21]
+  - ![image](https://github.com/vr4vet/vr4vet/assets/69582478/def3a2c4-b59f-458b-a167-47dc85e189a3)
+- **SpawnPosition:** The location the NPC spawns in at
+- **SpawnRotation:** Which way should the NPC look when it first spawns in. You should only change the Y-value here.
+- **ShouldFollow:**
+  - *False:* The NPC stands still (has idle animation)
+  - *True* The NPC will follow after the Player at a distance specified by the FollowThePlayer script which is a component on the NPC prefab. It looks like this:
+  - ![image](https://github.com/vr4vet/vr4vet/assets/69582478/af3a2276-7b31-4db8-b761-c1b7f3f9c394)
+    - *Start Following distance*: If the NPC is further away from the Player than this, then the NPC will move in closer
+    - *Personal Space Factor:* The Npc will never move closer to the Player than this distance. The player can of course move closer to the NPC, if they wish to. 
+- **Dialogue Trees SO:** A list of dialogues which the NPC can talk about to the player. Same as the list below, just different format. This is using the Scriptable Object called DialogueTree. It looks like this:
+  - ![image](https://github.com/vr4vet/vr4vet/assets/69582478/0d0ab3a5-0eb5-4fbc-9a15-a604d1395947)
+  - ![image](https://github.com/vr4vet/vr4vet/assets/69582478/39f4746f-4a14-4e8a-9501-0dff7e787b71)
+  - You can add lots of dialogue segments, ending in a question where each answer leads to a new (or old) dialogue segment.
+  - The JSON-dialgue-list below gets added to the DialogueTree-list.
+  - The script **Coversation controller** holds the NPC dialogue trees and has methods for changing between them, add adding more dialogues.  
+- **Dialogue Trees SO:** A list of dialogues which the NPC can talk about to the player. Same as above, just different format. This is using JSON.
+  - ` {
+	"sections": [
+		{
+			"dialogue": [
+				"Learn more about the Button spawner script here",
+				"The script is located at the root element of the NPC prefab. ",
+				"It generates buttons according to the answer options in the dialogue tree. "
+			],
+			"endAfterDialogue": false,
+			"branchPoint": {
+				"question": "You can have 1 button",
+				"answers": [
+					{
+						"answerLabel": "OK",
+						"nextElement": 1
+					}
+				]
+			}
+		},
+		{
+			"dialogue": [
+				"By having two buttons, we can add the option to repeat this portion of the dialogue. ",
+				"(You could go back to any portion of the dialogue, but let's not)"
+			],
+			"endAfterDialogue": false,
+			"branchPoint": {
+				"question": "Are you ready to proceed?",
+				"answers": [
+					{
+						"answerLabel": "No, repeat the info",
+						"nextElement": 1
+					},
+					{
+						"answerLabel": "Yes, onwards!",
+						"nextElement": 2
+					}
+				]
+			}
+		},
+		{
+			"dialogue": [
+				"The button text should scale pretty well depending on how much text there is in the answer-options."
+			],
+			"endAfterDialogue": false,
+			"branchPoint": {
+				"question": "Shall we move on?",
+				"answers": [
+					{
+						"answerLabel": "No, repeat the info",
+						"nextElement": 2
+					},
+					{
+						"answerLabel": "Yes",
+						"nextElement": 3
+					},
+					{
+						"answerLabel": "Yes, I would very much like to proceed. Nothing would make me more happy. Thank you so, so much! Let us move forward!",
+						"nextElement": 3
+					}
+				]
+			}
+		},
+		{
+			"dialogue": [
+				"The maximum number of buttons is currently 4.",
+				"The reason is that the buttons have to be big enough to display the text, and there is limited space on the dialogue-display. ",
+				"If you want more than 4 buttons, then you have to modify the script yourself."
+			],
+			"endAfterDialogue": false,
+			"branchPoint": {
+				"question": "That was all. What to do you want to do?",
+				"answers": [
+					{
+						"answerLabel": "Repeat the last section",
+						"nextElement": 3
+					},
+					{
+						"answerLabel": "Go back to the start",
+						"nextElement": 0
+					},
+					{
+						"answerLabel": "Bye",
+						"nextElement": 4
+					},
+					{
+						"answerLabel": "Goodbye",
+						"nextElement": 5
+					}
+				]
+			}
+		},
+		{
+			"dialogue": [
+				"Bye, bye!"
+			],
+			"endAfterDialogue": true,
+			"branchPoint": {
+				"question": "That was all. What to do you want to do?",
+				"answers": [
+					{
+						"answerLabel": "Repeat the last section",
+						"nextElement": 3
+					},
+					{
+						"answerLabel": "Go back to the start",
+						"nextElement": 0
+					},
+					{
+						"answerLabel": "Bye",
+						"nextElement": 2
+					},
+					{
+						"answerLabel": "Goodbye",
+						"nextElement": 2
+					}
+				]
+			}
+		},
+		{
+			"dialogue": [
+				"Goodbye to you too!"
+			],
+			"endAfterDialogue": true,
+			"branchPoint": {
+				"question": "That was all. What to do you want to do?",
+				"answers": [
+					{
+						"answerLabel": "Repeat the last section",
+						"nextElement": 3
+					},
+					{
+						"answerLabel": "Go back to the start",
+						"nextElement": 0
+					},
+					{
+						"answerLabel": "Bye",
+						"nextElement": 2
+					},
+					{
+						"answerLabel": "Goodbye",
+						"nextElement": 2
+					}
+				]
+			}
+		}
+	]
+}`
+  - The JSON-dialgue-list gets added to the DialogueTree-list above.
+  - The script **Coversation controller** holds the NPC dialogue trees and has methods for changing between them, add adding more dialogues.  
+- **Runtime Animation Controller:** The default one is called *NPCHumanoidAnimationController*
+  - There is room for using other runtime animation controllers here, however the different NPC scripts may need some modifications to stop complaining. Several of the scripts expects to find certain animation parameters and will complain otherwise. So be aware.
+
+## To spawn in the NPC you need to add the prefab called NPCSpawner into the scene
+- Here you specify which NPCs you want to spawn in this scene
+- If you want a NPC to have a certain behavior beyond what you are able to specify in the Scriptable Object, then you should add a script to the NPCSpawner in the scene, where you specify this. Such as I have done with the script you can see below called *Specialized NPC Behavior Demo*
+- ![image](https://github.com/vr4vet/vr4vet/assets/69582478/4c5de699-2993-4906-90ca-2d54a4138b40)
+
+## After all that is done, you can press play and you will have your NPC looking something like this:
+![image](https://github.com/vr4vet/vr4vet/assets/69582478/567bdad4-2a80-4e6e-8170-d20e7dca81f4)
 
 # More information that may be helpful
 
@@ -101,3 +285,5 @@ All animation and models are downloaded from mixamo.
   - based upon: Original
 
 For the models you also need to extract the textures.
+
+![image](https://github.com/vr4vet/vr4vet/assets/69582478/c18e6e06-038e-4e6b-9039-8b488989a2ff)

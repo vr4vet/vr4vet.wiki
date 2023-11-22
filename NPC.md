@@ -204,6 +204,7 @@
 - The player can always exit the dialogue by clicking on the Exit-Button
 - If the players moves in and out of the radius, then the dialogue will pop up again.
 - A question can currently have a maximum of 4 buttons. If you want more buttons then you have to change the *ButtonSpawner* script yourself. You can find it on the NPC prefab. 
+  - ![image](https://github.com/vr4vet/vr4vet/assets/69582478/4fc2ff2c-4826-441e-bc5b-404e7743271a)
 - The methods in the script *conversation controller* can be used to add more dialogues to the list and move between them. The NPC will signal to the player that it has a new and exciting dialogue, by waving both hands in the air. 
 
 ## Animation and Models from Mixamo
@@ -227,10 +228,10 @@
 #### Both animation and characters, the following has been modified in Unity:
 
 - The rig from generic to **humanoid** 
-  - (If you run the animation now, you will quicly see if the rig is bugged or not. Look at the feet)
+  - (If you run the animation now, you will quickly see if the rig is bugged or not. Look at the feet)
 - I have generated the avatar (used later in the animator component)
 - I have turned on loop for all the animations
-- I have set Root Transform Rotation paramters
+- I have set Root Transform Rotation parameters
   - bake into pose: true
   - based upon: Original
 
@@ -292,3 +293,5 @@ For the models you also need to extract the textures.
   - If you leave the NPCs look radius they will start to follow you
   - The NPC will stop following you if you are within the personal space factor - radius.
 - You can disable the follow-feature by setting the bool called *ShouldFollow* to false
+
+

@@ -2,9 +2,7 @@
 https://github.com/vr4vet/vr4vet/assets/69582478/c2086c3d-8e00-409f-88da-4b022347f2d5
 
 ## Add the necessary prefab:
-- **NPCToPlayerReferenceM
-
-anager** *(Will hopefully be replaced by BNG functionality in the future)*
+- **NPCToPlayerReferenceManager** *(Will hopefully be replaced by BNG functionality in the future)*
   - This is a singleton, and is easily accessed from the other scripts
   - Holds object-reference that the NPC needs, but cannot be set in the prefab
   - You **need** to drag and drop the correct values here:

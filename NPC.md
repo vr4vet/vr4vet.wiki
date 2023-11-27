@@ -1,6 +1,10 @@
 # How to add a NPC to a new scene
+https://github.com/vr4vet/vr4vet/assets/69582478/c2086c3d-8e00-409f-88da-4b022347f2d5
+
 ## Add the necessary prefab:
-- **NPCToPlayerReferenceManager** *(Will hopefully be replaced by BNG functionality in the future)*
+- **NPCToPlayerReferenceM
+
+anager** *(Will hopefully be replaced by BNG functionality in the future)*
   - This is a singleton, and is easily accessed from the other scripts
   - Holds object-reference that the NPC needs, but cannot be set in the prefab
   - You **need** to drag and drop the correct values here:
@@ -197,6 +201,10 @@
 
 ## After all that is done, you can press play and you will have your NPC looking something like this:
 ![image](https://github.com/vr4vet/vr4vet/assets/69582478/567bdad4-2a80-4e6e-8170-d20e7dca81f4)
+
+https://github.com/vr4vet/vr4vet/assets/69582478/87e903fa-b1d6-4ba7-a93b-4fd4aa4b4d2b
+
+- NPC with specialized behavior. Evelyn will only follow after you on the platform.  
 
 # More information that may be helpful
 ## Dialogue Trees, DialogueBoxController, ConversationController

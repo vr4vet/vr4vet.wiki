@@ -21,6 +21,7 @@
 * [Tutorial](Tutorial)
 * [UI Debugger](UI-Debugger)
 * [NPC](NPC)
+* [Inventory](Inventory)
 
 **Data components**
 * [Content data structure](Content-data-structure)

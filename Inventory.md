@@ -8,4 +8,4 @@ In order for the anchor to be placed properly on the rig's left hand, the prefab
 
 # Adjusting the keybind
 Under Assets/BNG Framework/Input there is a list of inputs that come bundled with the BNG framework
-![](https://imgur.com/a/s5sPWAY)
+![](https://imgur.com/RMeFEkV)

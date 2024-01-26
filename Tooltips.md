@@ -36,6 +36,7 @@ A prefab used to display tooltips with various contents.
  - `bool AlwaysAboveParent` | Whether the tooltip should always be above the parent object (Keep world x and z location of parent, and have y be a fixed distance above. Optional, defaults to true.
  - `bool CloseWhenDistant` | Whether the tooltip should close when player is too far away, as determined by CloseThreshold. Optional, defaults to false.
  - `float CloseThreshold` | How far away the player has to be for CloseWhenDistant to take effect. Optional, defaults to 10f.
+4. An example can be found in the script `TestScript.cs`, which creates a minimized tooltip whenever space is pressed.
 
 # Tooltip Properties
 - **Player**

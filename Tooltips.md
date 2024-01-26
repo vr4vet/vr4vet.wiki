@@ -22,6 +22,21 @@ A prefab used to display tooltips with various contents.
 4. To alter the contents of a tooltip, assign a string value to the header or text content. Examples: `tooltip.TextContent = "New Tooltip Content"` `tooltip.Header = "New Tooltip Header"`.
 5. Any alterations to content, position, or activation status will update dynamically while running.
 
+# Creating tooltips during runtime
+1. Get a reference to the Tooltip Manager
+2. Call the InstantiateTooltip function of the Tooltip Manager
+3. The InstantiateTooltip function uses the following parameters:
+ - `Transform Parent` | A reference to the transform that the tooltip is attached to.
+ - `string Header` | The header of the tooltip.
+ - `string Content` | The content of the tooltip.
+ - `string StartState` | The starting state of the tooltip. Allows "Open", "Closed", and "Minimized". Optional, defaults to "Open".
+ - `bool RemoveHeader` | Whether the header should be visible or not. Optional, defaults to false.
+ - `bool Unclosable` | Whether the tooltip should be impossible to close. Optional, defaults to false.
+ - `bool FacePlayer` | Whether the tooltip should face the player. Optional, defaults to true.
+ - `bool AlwaysAboveParent` | Whether the tooltip should always be above the parent object (Keep world x and z location of parent, and have y be a fixed distance above. Optional, defaults to true.
+ - `bool CloseWhenDistant` | Whether the tooltip should close when player is too far away, as determined by CloseThreshold. Optional, defaults to false.
+ - `float CloseThreshold` | How far away the player has to be for CloseWhenDistant to take effect. Optional, defaults to 10f.
+
 # Tooltip Properties
 - **Player**
  - A reference to the transform of the XR Rig. Will automatically apply the first transform with the Player tag. During runtime it references the HMD, as the rig itself does not move with the player.

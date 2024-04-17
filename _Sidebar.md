@@ -31,3 +31,6 @@
 
 **UX and UI**
 * [Canvas Follow](canvas-follow)
+
+**Extra Inputs**
+* [VR4VET Input Actions](VR4VET-Input-Actions)

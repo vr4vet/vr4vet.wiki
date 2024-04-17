@@ -3,6 +3,7 @@
 ## Add an empty object with Player Input component to scene
 ![image](https://github.com/vr4vet/vr4vet/assets/69513958/feff21d8-e0ac-46cc-84f8-4f15e3e5dd65)
 * **Actions**: Set in VR4VET Input Actions.inputactions here
+* **Behavior**: Select Invoke Unity Events
 
 ## Add an action in VR4VET Input Actions
 ![image](https://github.com/vr4vet/vr4vet/assets/69513958/a84637a0-d5af-4eb8-812d-8637a43f8346)

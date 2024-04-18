@@ -1,8 +1,8 @@
 
 # Adding Prefab & Setting values
 - Drag the prefab to your scene from VR4VET/Components/PauseMenu/Prefabs/VR4VER-PauseMenu
-- To open the menu, follow the first and last step of the [VR4VET Input Actions](VR4VET-Input-Actions) wiki page.
-  - Menu is now configured to open from the X button on the left controller and the 0 button on the keyboard.
+- To open the menu, assign the function NewMenuManger.PressHoldMenu to an input. Follow the first and last step of the [VR4VET Input Actions](VR4VET-Input-Actions) wiki page to do this.
+  - The input for the menu is now configured to open from the X button on the left controller and the 0 button on the keyboard.
 
 ## Menu Layers 
 This is the only field that you **need** to assign.

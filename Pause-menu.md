@@ -1,9 +1,8 @@
 
 # Adding Prefab & Setting values
 - Drag the prefab to your scene from VR4VET/Components/PauseMenu/Prefabs/VR4VER-PauseMenu
-- If you wish to open the menu, you just need to assign NewMenuManger.PressHoldMenu to an input. \
-Note: you should use this method for both long press and short press inputs
-  - Follow the first and last step of the [VR4VET Input Actions](VR4VET-Input-Actions) wiki page to open the menu.
+- To open the menu, follow the first and last step of the [VR4VET Input Actions](VR4VET-Input-Actions) wiki page.
+  - Menu is now configured to open from the X button on the left controller and the 0 button on the keyboard.
 
 ## Menu Layers 
 This is the only field that you **need** to assign.
@@ -16,7 +15,7 @@ These are the layers that will be rendered while you are in pause mode, excludin
 1. Pause Skybox Mat: Skybox to switch when going into Pause
 2. Skybox Mat: Skybox to switch when going out of the Pause-Menu
 3. Walls Material: When Paused, this material becomes transparent, it won't work is the Material is set to Opaque or if it is part of an Fbx
-4. Hold to Open: If true, you need to hold the input key to open the Menu
+4. Hold to Open: If true, you need to hold the input key to open the Menu \
 ![image](https://github.com/vr4vet/vr4vet/assets/8094167/302809c2-2913-4e41-a2bc-ce0fcf22aded)
 
 

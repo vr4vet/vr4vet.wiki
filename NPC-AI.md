@@ -16,11 +16,11 @@ To import the NPC AI prefab, follow the steps below in chronological order. The 
 11. On the NPCSpawner prefab, add a Player Input component with the VR4VET Input Actions. This is to ensure scenes with multiple NPC AI prefabs behave as intended. Here you can also set the global context.
 12. Update the NPC Humanoid Animation Controller in Assets/VR4VET/Components/NPC/Animations. To do this, add a isListening boolean, and create a Listening - Conversation State in the editor. Paste the Thoughtful Head Nod animation into Assets/VR4VET/Components/NPC/Animations/Gestures, and connect it to the state under Motion. Add one transition from the Blend Tree to the state, and two from the state to the Blend Tree. Set isListening to false going from the state to the tree, and to true in the other direction.
 
-# How to add an NPC to your scene
-_Assuming you have already imported the NPC AI code as explained above._
+# How to add an NPC AI to your scene
+_Assumes you have already imported the NPC AI code as explained above._
 1. In the scene you want to add an NPC AI prefab to, create a TranscriptionManager game object. Add the following scripts to the component: "Transcribe", "Microphone Record" and "Whisper Manager". Change the Strategy under the Whisper Manager to use beam search for better performance. Also uncheck the "Echo" option under Microphone Record. 
 2. In the same scene, create a SubtitleUI game Object with the following components: "Rect Transform", "Canvas", "Canvas Scaler", "Canvas Follow" and "VR Canvas". Set the Canvas Render Mode to World Space, and the game object Layer to UI. Set the Rect Transform Width and Height to 1250 and 600 respectively, and change the X and Y Scale to 0.005.
-3. Create a Subtitle game object as a child of SubtitleUI with a Rect Transform and TextMeshPro - Text(UI) component. Set the Width and Height to 350 and 50. Also enable wrapping and center align the TextMeshPro, and enable Auto Sizing.
+3. Create a Subtitle game object as a child of SubtitleUI with a Rect Transform and TextMeshPro - Text(UI) component. Set the Width and Height to 350 and 50. Also enable Wrapping, Center Align and Auto Sizing in the TextMeshPro component.
 4. Create an NPCScriptableObjects -> NPC as described on the NPC wiki page. Make sure to select the NPC AI prefab and not the NPC prefab.
 5. Add the object you just created to the scene's NPC Spawner, and you should be good to go.
 
@@ -30,8 +30,14 @@ _Assuming you have already imported the NPC AI code as explained above._
 On desktop, pressing the 'L' key will rotate between the following languages for transcription and the response: English, Norwegian, German and Dutch, in that order. Pressing 'U' will toggle the visibility of the transcription subtitles. Lastly, pressing 'E' on desktop and the 'B' button in VR will enable microphone input when a user is within range of an NPC AI. The intention is for the 'L' and 'U' keys to be moved to the main menu in projects where it is present. Additionally, users will need to hold down the microphone key for a few seconds before (and ideally after) they talk, to ensure Whisper gets enough time to successfully transcribe the data.
 
 ## Control when users can talk
-The "Interruptable" toggle on dialogue tree elements (in the editor) will enable or disable the ability for users to speak to the NPC AI on each item. 
+The "Interruptable" toggle on dialogue tree elements (in the editor) will enable or disable the ability for users to speak to the NPC AI on each item. This will display "Press B to talk" in the dialogue box, and show an animated microphone icon while the user is holding 'B' in VR or 'E' on desktop.
+
+## How to change the transcription weights
+Whisper offers a wide variety of model weights for transcription. The "tiny" model is the largest one that can be committed directly to GitHub. Using larger models is entirely possible, but will require keeping these files on your local drive (or alternatively splitting the binary files). We have tested a multitude of the available weights, and do not recommend using larger weights than "base". In other words, the "tiny" and "base" perform well, but larger models may take a long time to produce transcripts. 
+
+You can download other model weights from https://huggingface.co/ggerganov/whisper.cpp/tree/main. Simply place the binary file at Assets/StreamingAssets/Whisper, and change "Model Path" accordingly on the TranscriptionManager's Whisper Manager component in the editor. 
 
 ## Known problems
 * Clicking the microphone button will briefly stutter the game. This is a know input issue in Unity 2019, and is patched in later versions. If the microphone is active constantly (say if the user happens to be on a video call while playing the game), the game will not stutter.
 * If the microphone button is not held down sufficiently long enough, Whisper will not be able to produce a transcript. The NPC AI will let the user know it did not understand them in this case.
+* Whisper's "tiny" and "base" weights work well with English and German, but they are not great at interpreting Norwegian or Dutch. The accuracy can be improved by using larger weights, but this will come at the cost of processing time.

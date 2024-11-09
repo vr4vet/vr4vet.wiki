@@ -1,7 +1,8 @@
+NPC AI is a newer version of the existing NPC prefab that adds the ability for users to converse with the character in game. It also changes the behavior and look of the dialogue box to allow for conversations to take place in between scripted dialogue.
+
 # How to import NPC AI to other projects
 To import the NPC AI prefab, follow the steps below in chronological order. The term "paste" is here used to describe copy-pasting the relevant files from the NPCAI branch in the VR4VET repository into the same location (path) in the target repository (and naturally creating the necessary folders when needed).
 
-## General steps
 1. As the NPC uses OpenAI, it is neccesary to include an OpenAI key in the project. To do this, create a new .env file at root level. Then write "OPENAI_API_KEY = your key" without the quotation marks and hit save. 
 2. Under vr4vet/Assets/Resources, paste the "AudioFiles" folder and its subfolders. This contains audio files that play when attempting to converse with the NPC after internet connection has been lost.
 3. Under Packages, copy over the entire "Whisper" folder. This is neccesary as we have made changes to the 3rd party Whisper Unity package we use for transcription, thus it cannot be imported the usual way. Next, add the Whisper model binary file to Assets/StreamingAssets/Whisper. Additional models can also be added here. The default is ggml-tiny.bin.
@@ -15,7 +16,22 @@ To import the NPC AI prefab, follow the steps below in chronological order. The 
 11. On the NPCSpawner prefab, add a Player Input component with the VR4VET Input Actions. This is to ensure scenes with multiple NPC AI prefabs behave as intended. Here you can also set the global context.
 12. Update the NPC Humanoid Animation Controller in Assets/VR4VET/Components/NPC/Animations. To do this, add a isListening boolean, and create a Listening - Conversation State in the editor. Paste the Thoughtful Head Nod animation into Assets/VR4VET/Components/NPC/Animations/Gestures, and connect it to the state under Motion. Add one transition from the Blend Tree to the state, and two from the state to the Blend Tree. Set isListening to false going from the state to the tree, and to true in the other direction.
 
-## Scene-specific steps
+# How to add an NPC to your scene
+_Assuming you have already imported the NPC AI code as explained above._
 1. In the scene you want to add an NPC AI prefab to, create a TranscriptionManager game object. Add the following scripts to the component: "Transcribe", "Microphone Record" and "Whisper Manager". Change the Strategy under the Whisper Manager to use beam search for better performance. Also uncheck the "Echo" option under Microphone Record. 
 2. In the same scene, create a SubtitleUI game Object with the following components: "Rect Transform", "Canvas", "Canvas Scaler", "Canvas Follow" and "VR Canvas". Set the Canvas Render Mode to World Space, and the game object Layer to UI. Set the Rect Transform Width and Height to 1250 and 600 respectively, and change the X and Y Scale to 0.005.
 3. Create a Subtitle game object as a child of SubtitleUI with a Rect Transform and TextMeshPro - Text(UI) component. Set the Width and Height to 350 and 50. Also enable wrapping and center align the TextMeshPro, and enable Auto Sizing.
+4. Create an NPCScriptableObjects -> NPC as described on the NPC wiki page. Make sure to select the NPC AI prefab and not the NPC prefab.
+5. Add the object you just created to the scene's NPC Spawner, and you should be good to go.
+
+# Customization
+
+## Keyboard and VR inputs
+On desktop, pressing the 'L' key will rotate between the following languages for transcription and the response: English, Norwegian, German and Dutch, in that order. Pressing 'U' will toggle the visibility of the transcription subtitles. Lastly, pressing 'E' on desktop and the 'B' button in VR will enable microphone input when a user is within range of an NPC AI. The intention is for the 'L' and 'U' keys to be moved to the main menu in projects where it is present. Additionally, users will need to hold down the microphone key for a few seconds before (and ideally after) they talk, to ensure Whisper gets enough time to successfully transcribe the data.
+
+## Control when users can talk
+The "Interruptable" toggle on dialogue tree elements (in the editor) will enable or disable the ability for users to speak to the NPC AI on each item. 
+
+## Known problems
+* Clicking the microphone button will briefly stutter the game. This is a know input issue in Unity 2019, and is patched in later versions. If the microphone is active constantly (say if the user happens to be on a video call while playing the game), the game will not stutter.
+* If the microphone button is not held down sufficiently long enough, Whisper will not be able to produce a transcript. The NPC AI will let the user know it did not understand them in this case.

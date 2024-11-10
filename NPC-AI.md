@@ -23,7 +23,7 @@ To import the NPC AI prefab, follow the steps below in chronological order. The 
 
 1. As the NPC uses OpenAI, it is neccesary to include an OpenAI key in the project. To do this, create a new .env file at root level. Then write "OPENAI_API_KEY = your key" without the quotation marks and hit save. It will look something like pictured below.
 ![ENV](https://github.com/user-attachments/assets/07b3a8a8-c163-4560-8c54-0b92d946cff7) 
-2. _(OPTIONAL)_ Under vr4vet/Assets/Resources, paste the "AudioFiles" folder and its subfolders. This contains audio files that originally played when attempting to converse with the NPC after internet connection has been lost. This is no longer functional, however. More about this under Known Issues.
+2. _(OPTIONAL)_ Under vr4vet/Assets/Resources, paste the "AudioFiles" folder and its subfolders. This contains audio files that originally played when attempting to converse with the NPC after internet connection has been lost. This is no longer functional, however. More about this under _Known problems_.
 
     ![Audio files](https://github.com/user-attachments/assets/02126c4d-a51e-467e-9276-ed0b72dce86b)
 

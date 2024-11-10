@@ -21,6 +21,7 @@
 * [Tutorial](Tutorial)
 * [UI Debugger](UI-Debugger)
 * [NPC](NPC)
+* [NPC AI](NPC-AI)
 * [Inventory](Inventory)
 * [Tooltips](Tooltips)
 

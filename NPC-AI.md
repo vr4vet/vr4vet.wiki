@@ -14,7 +14,7 @@ After receiving a response from OpenAI's API based on what the user said, the re
 
 ![NPC replying to the user](https://github.com/user-attachments/assets/f419dcc0-416f-441a-a58e-c707c2c5e5b2)
 
-While awaiting the response, the dialogue box will show a loading animation, and the user can see a transcript of what they said as subtitles. Here the application is run using an emulator, so the hands overlay some of the transcript.
+While awaiting the response, the dialogue box will show a loading animation, and the user can see a transcript of what they said as subtitles. Here the application is running in emulator, so the hands overlay some of the transcript.
 
 ![Transcript of user speech](https://github.com/user-attachments/assets/cd481628-fb0c-42f4-b78a-2e0371816268)
 
@@ -69,7 +69,7 @@ To import the NPC AI prefab, follow the steps below in chronological order. The 
    ![Restart object](https://github.com/user-attachments/assets/db4ff3e6-13c2-4a39-b8e1-31deff5225c0)
    ![Restart editor](https://github.com/user-attachments/assets/47da126d-d45b-422c-9836-01cf7672b420)
 
-   ![Restart editor]https://github.com/user-attachments/assets/912c586c-ad0c-465f-a904-6f3da79cdf12)
+   ![Restart editor](https://github.com/user-attachments/assets/912c586c-ad0c-465f-a904-6f3da79cdf12)
 
 12. On the NPCSpawner prefab, add a Player Input component with the VR4VET Input Actions. This is to ensure scenes with multiple NPC AI prefabs behave as intended. Here you can also set the global context.
 

@@ -117,6 +117,13 @@ From our experience, WitAI offers faster transcriptions while OpenAI offers bett
 
 ![TTS](https://github.com/user-attachments/assets/6fb4ac1d-bd77-456c-9438-9b21fbc6a8c5)
 
+## How to change voice presets
+Whether WitAI or OpenAI is chosen, navigate to the specific NPC AI in the NPCSpawner and select one of the available presets in the drop-down menu under the Dialogue Tree JSON component. 
+
+![Skjermbilde 2024-11-11 115005](https://github.com/user-attachments/assets/a1691cca-7d32-4106-a9a9-3786d8425321)
+![Skjermbilde 2024-11-11 115017](https://github.com/user-attachments/assets/5dc1aa71-e378-48b7-ac04-83d50bff35e0)
+
+
 ## How to change the transcription weights
 Whisper offers a wide variety of model weights for transcription. The "tiny" model is the largest one that can be committed directly to GitHub. Using larger models is entirely possible, but will require keeping these files on your local drive (or alternatively splitting the binary files). We have tested a multitude of the available weights, and do not recommend using larger weights than "base". In other words, the "tiny" and "base" perform well, but larger models may take a long time to produce transcripts. 
 
@@ -124,7 +131,7 @@ You can download other model weights from https://huggingface.co/ggerganov/whisp
 
 ![Whisper path](https://github.com/user-attachments/assets/46aaa19d-ed1d-4552-aacc-919fb583cb9c)
 
-## Known problems
+# Known problems
 * Clicking the microphone button will briefly stutter the game. This is a know input issue in Unity 2019, and is patched in later versions. If the microphone is active constantly (say if the user happens to be on a video call while playing the game), the game will not stutter.
 * If the microphone button is not held down sufficiently long enough, Whisper will not be able to produce a transcript. The NPC AI will let the user know it did not understand them in this case. We reccomend informing users to hold down the microphone button for at least a second before speaking.
 * Whisper's "tiny" and "base" weights work well with English and German, but they are not great at interpreting Norwegian or Dutch. The accuracy can be improved by using larger weights, but this will come at the cost of processing time.

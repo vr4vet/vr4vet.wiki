@@ -19,7 +19,7 @@ After receiving a response from OpenAI's API based on what the user said, the re
 While awaiting the response, the dialogue box will show a loading animation, and the user can see a transcript of what they said as subtitles. Here the application is running in emulator, so the hands overlay some of the transcript.
 
 # How to import NPC AI to other projects
-1. Download the NPC AI .unitypackage and Whisper .zip files
+1. Download the NPC AI .unitypackage and Whisper .zip files from [google disk](https://drive.google.com/drive/folders/1aTEdkm020dgN4nt6TFVU6FxWb2PRnYEW?usp=drive_link).
 2. In Unity, go to Assets -> Import Package -> Custom Package, then select the .unitypackage file you downloaded.
 3. Unzip the Whisper folder you downloaded.
 4. In Unity, go to Window -> Package Manager -> + -> Add package from disk, then select the .json file within the Whisper folder.

@@ -23,7 +23,9 @@ While awaiting the response, the dialogue box will show a loading animation, and
 2. In Unity, go to Assets -> Import Package -> Custom Package, then select the .unitypackage file you downloaded.
 3. Unzip the Whisper folder you downloaded.
 4. In Unity, go to Window -> Package Manager -> + -> Add package from disk, then select the .json file within the Whisper folder.
-5. That's it. In the event of any errors, the "How to setup NPC AI from scratch" section could be helpful.
+5. As the NPC uses OpenAI, it is neccesary to include an OpenAI key in the project. To do this, create a new .env file at root level. Then write "OPENAI_API_KEY = your key" without the quotation marks and hit save. It will look something like pictured below.
+![ENV](https://github.com/user-attachments/assets/07b3a8a8-c163-4560-8c54-0b92d946cff7) 
+6. That's it. In the event of any errors, the "How to setup NPC AI from scratch" section prove helpful.
 
 ## Importing to Blue Sector
 As changes have been made to assets the NPCs rely on within both the VR4VET and Blue Sector repositories, importing to Blue Sector requires careful consideration. At the time of writing this, a PR has been created from the _npcai-unitypackage_ branch. "Tasks" under Assets/VR4VET/Components/Tasks has been toggled when importing the .unitypackage file to this branch, but otherwise things have been left as-is. The PR should showcase which assets have been changed. We reccommend someone with experience working on Blue Sector reviews these changes and only imports the neccesary assets when importing the package.
@@ -97,6 +99,7 @@ In the event that importing the packages is not possible, follow the steps below
 
 1. As the NPC uses OpenAI, it is neccesary to include an OpenAI key in the project. To do this, create a new .env file at root level. Then write "OPENAI_API_KEY = your key" without the quotation marks and hit save. It will look something like pictured below.
 ![ENV](https://github.com/user-attachments/assets/07b3a8a8-c163-4560-8c54-0b92d946cff7) 
+
 2. Under vr4vet/Assets/Resources, paste the "AudioFiles" folder and its subfolders. This contains audio files that plays when attempting to converse with the NPC after internet connection has been lost.
 
     ![Audio files](https://github.com/user-attachments/assets/02126c4d-a51e-467e-9276-ed0b72dce86b)

@@ -19,7 +19,7 @@ After receiving a response from OpenAI's API based on what the user said, the re
 While awaiting the response, the dialogue box will show a loading animation, and the user can see a transcript of what they said as subtitles. Here the application is running in emulator, so the hands overlay some of the transcript.
 
 # How to import NPC AI to other projects
-1. Download the NPC AI .unitypackage and Whisper .zip files from [google disk](https://drive.google.com/drive/folders/1aTEdkm020dgN4nt6TFVU6FxWb2PRnYEW?usp=drive_link).
+1. Download the NPC AI .unitypackage and Whisper .zip files from [releases](https://github.com/vr4vet/vr4vet/releases/tag/npcai-v1.0).
 2. In Unity, go to Assets -> Import Package -> Custom Package, then select the .unitypackage file you downloaded.
 3. Unzip the Whisper folder you downloaded.
 4. In Unity, go to Window -> Package Manager -> + -> Add package from disk, then select the .json file within the Whisper folder.
@@ -93,6 +93,9 @@ Currently when the user loses internet connection and attempts to converse with 
 * If the microphone button is not held down sufficiently long enough, Whisper will not be able to produce a transcript. The NPC AI will let the user know it did not understand them in this case. We reccomend informing users to hold down the microphone button for at least a second before speaking. Alternatively, the "Please check your microphone" response could be replaced by "Please ensure you are holding down the microphone button for a few seconds".
 * Whisper's "tiny" and "base" weights work well with English and German, but they are not great at interpreting Norwegian or Dutch. The accuracy can be improved by using larger weights, but this will come at the cost of processing time.
 * Wit.ai can be exeptionally hard to understand in Norwegian.
+
+# Coding conventions
+The [vr4vet coding conventions](https://github.com/vr4vet/vr4vet/wiki/Coding-Conventions) have mostly been followed, with the exception of variable names. Variable names in this package generally use camelCase, but references to the package's AI classes (i. e. AIConversationController.cs) are PascalCase and prepended with an underscore.
 
 # How to setup NPC AI from scratch
 In the event that importing the packages is not possible, follow the steps below in chronological order to manually set up the prefab. The term "paste" is here used to describe copy-pasting the relevant files from the NPCAI branch in the VR4VET repository into the same location (path) in the target repository (and naturally creating the necessary folders when needed).

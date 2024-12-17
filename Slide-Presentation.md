@@ -15,7 +15,7 @@ It has the following features:
 
 # Adding prefabs to the scene
 - Drag the SlidePresentation prefab to your scene from Assets/VR4VET/Components/SlidePresentation/Prefabs/SlidePresentation.prefab
-- Adjust its position and scale. I do not recommend changing its width and height attributes.
+- Adjust its position and scale. I do not recommend changing its width and height attributes, although it is not prohibited and may be required when a different aspect ratio is needed.
 - Drag as many Slide prefab as required to your scene from Assets/VR4VET/Components/SlidePresentation/Prefabs/Slide.prefab. Do one for each of the presentation's slides. They can be placed anywhere in the hierarchy, but making them children of the SlidePresentation might be the easiest.
 - (Optional) Drag the SlideController prefab to your scene from Assets/VR4VET/Components/SlidePresentation/Prefabs/SlideController.prefab and position and scale as desired.
 

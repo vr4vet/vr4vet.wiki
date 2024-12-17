@@ -2,7 +2,7 @@
 <img src="https://github.com/user-attachments/assets/6641285f-08b4-49b5-b773-09e7558a0c6d" alt="Slide Presentation and Control Panel" width="600">
 
 # About the prefab
-The SlidePresentation prefab allows a slideshow presentation to be displayed in a scene. It works in tandem with the Slide prefab, which is the slide itself. It iterates through a set of instances of the Slide prefab, and displays its content. The SlidePresentation.cs script has many public methods which can be used to control the slideshow. It also invokes events when performing certain actions, which other scripts can listen to.
+The SlidePresentation prefab allows a slideshow presentation to be displayed in a scene. It works in tandem with the Slide prefab, which is the slide itself. It iterates through a set of instances of the Slide prefab and displays their contents. The SlidePresentation.cs script has many public methods which can be used to control the slideshow. It also invokes events when performing certain actions, which other scripts can listen to.
 
 It has the following features:
 - Display any image.
@@ -16,7 +16,7 @@ It has the following features:
 # Adding prefabs to the scene
 - Drag the SlidePresentation prefab to your scene from Assets/VR4VET/Components/SlidePresentation/Prefabs/SlidePresentation.prefab
 - Adjust its position and scale. I do not recommend changing its width and height attributes, although it is not prohibited and may be required when a different aspect ratio is needed.
-- Drag as many Slide prefab as required to your scene from Assets/VR4VET/Components/SlidePresentation/Prefabs/Slide.prefab. Do one for each of the presentation's slides. They can be placed anywhere in the hierarchy, but making them children of the SlidePresentation might be the easiest.
+- Drag as many Slide prefabs as required to your scene from Assets/VR4VET/Components/SlidePresentation/Prefabs/Slide.prefab. Do one for each of the presentation's slides. They can be placed anywhere in the hierarchy, but making them children of the SlidePresentation might be the easiest.
 - (Optional) Drag the SlideController prefab to your scene from Assets/VR4VET/Components/SlidePresentation/Prefabs/SlideController.prefab and position and scale as desired.
 
 You will then end up with a hierarchy that looks something like this:  

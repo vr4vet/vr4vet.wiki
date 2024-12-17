@@ -13,7 +13,7 @@ It has the following features:
 - Adjust video clip audio volume.
 - Mute video clip audio volume.
 
-# Adding Prefabs to the scene
+# Adding prefabs to the scene
 - Drag the SlidePresentation prefab to your scene from Assets/VR4VET/Components/SlidePresentation/Prefabs/SlidePresentation.prefab
 - Adjust its position and scale. I do not recommend changing its width and height attributes.
 - Drag as many Slide prefab as required to your scene from Assets/VR4VET/Components/SlidePresentation/Prefabs/Slide.prefab. Do one for each of the presentation's slides. They can be placed anywhere in the hierarchy, but making them children of the SlidePresentation might be the easiest.

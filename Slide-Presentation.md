@@ -14,6 +14,7 @@ It has the following features:
 - Mute video clip audio volume.
 
 # Adding prefabs to the scene
+- Download and install the latest Unity Package from [Releases.](https://github.com/vr4vet/vr4vet/releases)
 - Drag the SlidePresentation prefab to your scene from Assets/VR4VET/Components/SlidePresentation/Prefabs/SlidePresentation.prefab
 - Adjust its position and scale. I do not recommend changing its width and height attributes, although it is not prohibited and may be required when a different aspect ratio is needed.
 - Drag as many Slide prefabs as required to your scene from Assets/VR4VET/Components/SlidePresentation/Prefabs/Slide.prefab. Do one for each of the presentation's slides. They can be placed anywhere in the hierarchy, but making them children of the SlidePresentation might be the easiest.

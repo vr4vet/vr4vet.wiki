@@ -2,7 +2,7 @@
 <img src="https://github.com/user-attachments/assets/6641285f-08b4-49b5-b773-09e7558a0c6d" alt="Slide Presentation and Control Panel" width="600">
 
 # About the prefab
-The SlidePresentation prefab allows a slideshow presentation to be displayed in a scene. It works in tandem with the Slide prefab, which is the slide itself. It iterates through a set of instances of the Slide prefab, and displays its content. The SlidePresentation prefab has many public methods which can be used to control the slideshow. It also invokes events when performing certain actions, which other scripts can listen to.
+The SlidePresentation prefab allows a slideshow presentation to be displayed in a scene. It works in tandem with the Slide prefab, which is the slide itself. It iterates through a set of instances of the Slide prefab, and displays its content. The SlidePresentation.cs script has many public methods which can be used to control the slideshow. It also invokes events when performing certain actions, which other scripts can listen to.
 
 It has the following features:
 - Display any image.

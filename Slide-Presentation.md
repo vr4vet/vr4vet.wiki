@@ -53,6 +53,7 @@ An example of how a Slide can be set up:
 # Setting up the SlideController prefab
 - Go through all buttons' OnClick() events and connect the corresponding public methods in SlidePresentation.cs. 
 - Place the "Bar" object (found in "VolumeBar" in the Audio Panel) in SlidePresentation's "Volume Bar" slot. 
+- Make sure that UI elements match SlidePresentation's starting state. This especially applies to toggleable UI elements as they may be in the wrong visual state when configured incorrectly!
 - See the Reception scene for an example.
 
 

@@ -18,6 +18,7 @@
 * [VR Emulator](VR-Emulator)
 * [Video Player](video-player)
 * [Scene transition method](Scene-transition-method)
+* [Slide Presentation](Slide-Presentation)
 * [Tutorial](Tutorial)
 * [UI Debugger](UI-Debugger)
 * [NPC](NPC)
